@@ -11,8 +11,8 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@500;700;800&family=Grenze+Gotisch:wght@600;800&display=swap"
     />
-    <script type="module" crossorigin src="./assets/index-BJjxi2Sj.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-gsLeT1yn.css">
+    <script type="module" crossorigin src="./assets/index-DracuICs.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Ckrb7d3N.css">
   </head>
   <body data-rol="">
     <canvas id="oyun"></canvas>
@@ -22,10 +22,24 @@
     <div id="hud" class="yalniz-oyuncu">
       <div id="party"></div>
       <div id="alt">
+        <div id="olum" hidden>
+          <h2>Ölümün eşiğindesin</h2>
+          <p id="olumT"></p>
+          <div id="olumP"></div>
+          <div class="sira">
+            <button id="olumB" class="main">Zarı at (Boşluk)</button>
+            <button id="olumI" hidden>★ İlhamla at (X)</button>
+          </div>
+        </div>
         <div id="hint" role="status"></div>
         <div id="durum">
           <button id="sayfaB" data-tip="Karakter sayfası (Tab)"><b id="sev">1</b></button>
           <div class="cubuk xp" data-tip="Partinin deneyimi"><i id="xpQ"></i></div>
+          <button
+            id="ilhamB"
+            hidden
+            data-tip="İlhamın (X): dövüşte yakınca beklemelerin sıfırlanır, canın ve nefesin dolar, kısa süre öfkelenirsin. Bir zarı da ilhamla atabilirsin."
+          ></button>
           <span id="altin" data-tip="Altının"><b id="altinN">0</b></span>
         </div>
         <div id="can" class="cubuk"><i id="canLag"></i><i id="canQ"></i><i id="canS"></i><b id="canN"></b></div>
