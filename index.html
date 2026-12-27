@@ -11,8 +11,8 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@500;700;800&family=Grenze+Gotisch:wght@600;800&display=swap"
     />
-    <script type="module" crossorigin src="./assets/index-Dbu38m1e.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CQH9XOnY.css">
+    <script type="module" crossorigin src="./assets/index-C8_lbjpX.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-D2BW8sKn.css">
   </head>
   <body data-rol="">
     <canvas id="oyun"></canvas>
@@ -35,6 +35,11 @@
             id="ilhamB"
             hidden
             data-tip="İlhamın (X): dövüşte yakınca beklemelerin sıfırlanır, canın ve nefesin dolar, kısa süre öfkelenirsin. Bir zarı da ilhamla atabilirsin."
+          ></button>
+          <button
+            id="emirB"
+            hidden
+            data-tip="Yoldaşlarına emir ver (V). İmleç bir düşmanın üstündeyken V’ye basarsan ona saldırtabilirsin."
           ></button>
           <span id="altin" data-tip="Altının"><b id="altinN">0</b></span>
         </div>
@@ -63,7 +68,9 @@
       </aside>
       <div id="beden" hidden></div>
       <div id="zarbar" class="slab"></div>
+      <div id="sagtik" class="slab" role="group" aria-label="Hızlı menü" hidden></div>
     </div>
+    <div id="emir" class="yalniz-oyuncu" role="group" aria-label="Yoldaşlara emir" hidden></div>
 
     <div id="log" aria-live="polite"></div>
     <form id="soz" hidden>
