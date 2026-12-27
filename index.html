@@ -11,8 +11,8 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@500;700;800&family=Cinzel:wght@600;800&display=swap"
     />
-    <script type="module" crossorigin src="./assets/index-e89vjgsu.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-T1oIdtgi.css">
+    <script type="module" crossorigin src="./assets/index-wz8YAVQ8.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-3QEd6cfg.css">
   </head>
   <body data-rol="">
     <canvas id="oyun"></canvas>
@@ -60,6 +60,7 @@
       <label class="slab yalniz-oyuncu"><input id="sozG" type="checkbox" />Yalnızca DM duysun</label>
     </form>
     <div id="kose" class="yalniz-oyuncu">
+      <button id="haritaB" title="Dünya haritası (tuş: M)">Harita</button>
       <button id="zarAt" title="d20 at">d20</button>
       <button id="tarz" title="Görünüşü değiştir (tuş: L)"></button>
       <button id="muzik" title="Müzik"></button>
@@ -68,6 +69,16 @@
     </div>
     <div id="gorevler" class="yalniz-oyuncu"></div>
     <div id="baslik" hidden></div>
+    <div id="harita" hidden>
+      <div class="slab">
+        <header>
+          <h2 id="haritaN"></h2>
+          <small id="haritaI"></small><button id="haritaK">Kapat</button>
+        </header>
+        <canvas id="haritaC"></canvas>
+      </div>
+    </div>
+    <div id="tabelaY" hidden></div>
     <div id="sayfa" hidden></div>
     <div id="konus" hidden></div>
     <div id="duyuru" hidden></div>
