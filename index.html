@@ -11,8 +11,8 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@500;700;800&family=Cinzel:wght@600;800&display=swap"
     />
-    <script type="module" crossorigin src="./assets/index-DFjmOSEL.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CgEp03ew.css">
+    <script type="module" crossorigin src="./assets/index-DNkHNCn1.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DqN7Z_kG.css">
   </head>
   <body data-rol="">
     <canvas id="oyun"></canvas>
@@ -23,12 +23,21 @@
       <div id="party"></div>
       <div id="alt">
         <div id="hint" role="status"></div>
+        <div id="durum">
+          <button id="sayfaB" data-tip="Karakter sayfası (Tab)"><b id="sev">1</b></button>
+          <div class="cubuk xp" data-tip="Partinin deneyimi"><i id="xpQ"></i></div>
+          <span id="altin" data-tip="Altının"><b id="altinN">0</b></span>
+        </div>
         <div id="can" class="cubuk"><i id="canLag"></i><i id="canQ"></i><i id="canS"></i><b id="canN"></b></div>
-        <div id="slots"></div>
+        <div id="sira">
+          <div id="slots"></div>
+          <div id="iksirler"></div>
+        </div>
       </div>
     </div>
     <div id="boss" hidden>
       <b id="bossN"></b>
+      <small id="bossT"></small>
       <div class="cubuk"><i id="bossLag"></i><i id="bossQ"></i></div>
     </div>
 
@@ -52,9 +61,14 @@
     </form>
     <div id="kose" class="yalniz-oyuncu">
       <button id="zarAt" title="d20 at">d20</button>
+      <button id="tarz" title="Görünüşü değiştir (tuş: L)"></button>
       <button id="ses" title="Ses"></button>
       <button id="cik" title="Odadan çık">Çık</button>
     </div>
+    <div id="gorevler" class="yalniz-oyuncu"></div>
+    <div id="baslik" hidden></div>
+    <div id="sayfa" hidden></div>
+    <div id="konus" hidden></div>
     <div id="duyuru" hidden></div>
     <div id="mektuplar"></div>
     <div id="dunyalar" hidden></div>
