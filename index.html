@@ -1,0 +1,64 @@
+<!doctype html>
+<!-- © 2026 Evona Games. Tüm hakları saklıdır. -->
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <title>ProjectDM</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#07141a" />
+    <link rel="icon" href="./ikon.svg" type="image/svg+xml" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@500;700;800&display=swap"
+    />
+    <script type="module" crossorigin src="./assets/index-CG92rMmd.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CBF-gzcw.css">
+  </head>
+  <body data-rol="">
+    <canvas id="oyun"></canvas>
+    <div id="flash"></div>
+
+    <!-- oyuncu -->
+    <div id="hud" class="yalniz-oyuncu">
+      <div id="party"></div>
+      <div id="alt">
+        <div id="hint" role="status"></div>
+        <div id="can" class="cubuk"><i id="canLag"></i><i id="canQ"></i><i id="canS"></i><b id="canN"></b></div>
+        <div id="slots"></div>
+      </div>
+    </div>
+    <div id="boss" hidden>
+      <b id="bossN"></b>
+      <div class="cubuk"><i id="bossLag"></i><i id="bossQ"></i></div>
+    </div>
+
+    <!-- DM -->
+    <div id="dmui" class="yalniz-dm">
+      <aside id="alet" class="slab"></aside>
+      <div id="zaman" class="slab"></div>
+      <aside id="sag">
+        <section id="oda" class="slab"></section>
+        <section id="kisiler" class="slab"></section>
+        <section id="secili" class="slab" hidden></section>
+      </aside>
+      <div id="beden" hidden></div>
+      <div id="zarbar" class="slab"></div>
+    </div>
+
+    <div id="log" aria-live="polite"></div>
+    <form id="soz" hidden>
+      <input id="sozM" maxlength="90" placeholder="Söyle, Enter ile gönder" autocomplete="off" />
+    </form>
+    <div id="kose" class="yalniz-oyuncu">
+      <button id="zarAt" title="d20 at">d20</button>
+      <button id="ses" title="Ses"></button>
+      <button id="cik" title="Odadan çık">Çık</button>
+    </div>
+    <div id="don" hidden>Zaman durdu</div>
+    <div id="zar" hidden></div>
+    <div id="note" class="slab" hidden></div>
+    <div id="toast" class="slab" hidden></div>
+    <div id="tip" class="slab" hidden></div>
+    <main id="menu"></main>
+  </body>
+</html>
