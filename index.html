@@ -11,8 +11,8 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@500;700;800&display=swap"
     />
-    <script type="module" crossorigin src="./assets/index-CG92rMmd.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CBF-gzcw.css">
+    <script type="module" crossorigin src="./assets/index-P-TW0yOn.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CHS9Hbcj.css">
   </head>
   <body data-rol="">
     <canvas id="oyun"></canvas>
@@ -34,7 +34,7 @@
 
     <!-- DM -->
     <div id="dmui" class="yalniz-dm">
-      <aside id="alet" class="slab"></aside>
+      <aside id="alet" class="slab"><div></div></aside>
       <div id="zaman" class="slab"></div>
       <aside id="sag">
         <section id="oda" class="slab"></section>
@@ -48,12 +48,16 @@
     <div id="log" aria-live="polite"></div>
     <form id="soz" hidden>
       <input id="sozM" maxlength="90" placeholder="Söyle, Enter ile gönder" autocomplete="off" />
+      <label class="slab yalniz-oyuncu"><input id="sozG" type="checkbox" />Yalnızca DM duysun</label>
     </form>
     <div id="kose" class="yalniz-oyuncu">
       <button id="zarAt" title="d20 at">d20</button>
       <button id="ses" title="Ses"></button>
       <button id="cik" title="Odadan çık">Çık</button>
     </div>
+    <div id="duyuru" hidden></div>
+    <div id="mektuplar"></div>
+    <div id="dunyalar" hidden></div>
     <div id="don" hidden>Zaman durdu</div>
     <div id="zar" hidden></div>
     <div id="note" class="slab" hidden></div>
