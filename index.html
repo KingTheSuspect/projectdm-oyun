@@ -11,8 +11,8 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@500;700;800&family=Grenze+Gotisch:wght@600;800&display=swap"
     />
-    <script type="module" crossorigin src="./assets/index-DamrxHI1.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-B3OuS_X3.css">
+    <script type="module" crossorigin src="./assets/index-Ch-vGsaD.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BJVDIXbZ.css">
   </head>
   <body data-rol="">
     <canvas id="oyun"></canvas>
@@ -103,12 +103,26 @@
     <div id="baslik" hidden></div>
     <div id="hedefY" class="yalniz-oyuncu" role="status" hidden></div>
     <div id="harita" hidden>
-      <div class="slab">
-        <header>
-          <h2 id="haritaN"></h2>
-          <small id="haritaI"></small><button id="haritaK">Kapat</button>
-        </header>
+      <canvas id="haritaZ"></canvas>
+      <aside>
+        <h2 id="haritaN"></h2>
+        <small id="haritaI"></small>
+        <div id="haritaL"></div>
+      </aside>
+      <nav>
+        <button type="button" id="haritaSB">Burası</button>
+        <button type="button" id="haritaSD">Diyar</button>
+        <span></span>
+        <button type="button" id="haritaBul">Beni bul</button>
+        <button type="button" id="haritaE" aria-label="Uzaklaştır">−</button>
+        <button type="button" id="haritaA" aria-label="Yakınlaştır">+</button>
+        <button type="button" id="haritaO">Bütün sayfa</button>
+        <button type="button" id="haritaK">Kapat (M)</button>
+      </nav>
+      <div id="haritaR">
         <canvas id="haritaC"></canvas>
+        <canvas id="haritaU"></canvas>
+        <div id="haritaP" hidden></div>
       </div>
     </div>
     <div id="tabelaY" hidden></div>
