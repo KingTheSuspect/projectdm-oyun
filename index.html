@@ -11,8 +11,8 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@500;700;800&family=Grenze+Gotisch:wght@600;800&display=swap"
     />
-    <script type="module" crossorigin src="./assets/index-CkizaMBB.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-D4JLdQNV.css">
+    <script type="module" crossorigin src="./assets/index-DW3WW2KR.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BwMnK0wj.css">
   </head>
   <body data-rol="">
     <canvas id="oyun"></canvas>
@@ -87,7 +87,19 @@
       <button id="tanriB" class="main" hidden data-tip="Tanrı görünümüne dön (T)">Tanrı (T)</button>
       <button id="cik" title="Odadan çık">Çık</button>
     </div>
-    <div id="gorevler" class="yalniz-oyuncu"></div>
+    <div id="hikaye" class="yalniz-oyuncu">
+      <button id="simdi" hidden data-tip="Hikâyenin şimdiki adımı. Tıkla: yerdeki altın izi aç ya da kapat"></button>
+      <div id="gorevler"></div>
+    </div>
+    <div id="perde" hidden>
+      <i></i><i></i>
+      <div class="unvan"></div>
+      <div class="alt">
+        <b></b>
+        <p></p>
+      </div>
+      <button>Geç (Boşluk)</button>
+    </div>
     <div id="yasak" class="yalniz-oyuncu" hidden>Burada büyü yasak: muhafız görürse saldırır</div>
     <div id="baslik" hidden></div>
     <div id="harita" hidden>
