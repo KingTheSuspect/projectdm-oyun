@@ -11,8 +11,8 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@500;700;800&family=Grenze+Gotisch:wght@600;800&display=swap"
     />
-    <script type="module" crossorigin src="./assets/index-DW3WW2KR.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BwMnK0wj.css">
+    <script type="module" crossorigin src="./assets/index-Ben0wYWC.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BdbNMoVh.css">
   </head>
   <body data-rol="">
     <canvas id="oyun"></canvas>
@@ -78,17 +78,15 @@
       <label class="slab yalniz-oyuncu"><input id="sozG" type="checkbox" />Yalnızca DM duysun</label>
     </form>
     <div id="kose" class="yalniz-oyuncu">
+      <button id="gorevB" title="Ne yapıyoruz: ana hedef ve yan işler (tuş: J)">Görevler</button>
       <button id="haritaB" title="Dünya haritası (tuş: M)">Harita</button>
       <button id="zarAt" title="d20 at">d20</button>
-      <button id="tarz" title="Görünüşü değiştir (tuş: L)"></button>
-      <button id="kan" title="Kan ve parçalanma: çok, az, kapalı"></button>
-      <button id="muzik" title="Müzik"></button>
-      <button id="ses" title="Ses"></button>
+      <button id="ayarB" title="Arayüz boyutu, görünüş, ses, kan (tuş: O)">Ayarlar</button>
       <button id="tanriB" class="main" hidden data-tip="Tanrı görünümüne dön (T)">Tanrı (T)</button>
       <button id="cik" title="Odadan çık">Çık</button>
     </div>
     <div id="hikaye" class="yalniz-oyuncu">
-      <button id="simdi" hidden data-tip="Hikâyenin şimdiki adımı. Tıkla: yerdeki altın izi aç ya da kapat"></button>
+      <button id="simdi" hidden data-tip="Partinin şimdi yapacağı. Tıkla: yerdeki altın izi aç ya da kapat"></button>
       <div id="gorevler"></div>
     </div>
     <div id="perde" hidden>
@@ -100,8 +98,10 @@
       </div>
       <button>Geç (Boşluk)</button>
     </div>
+    <div id="kavga" class="yalniz-oyuncu" role="status" hidden></div>
     <div id="yasak" class="yalniz-oyuncu" hidden>Burada büyü yasak: muhafız görürse saldırır</div>
     <div id="baslik" hidden></div>
+    <div id="hedefY" class="yalniz-oyuncu" role="status" hidden></div>
     <div id="harita" hidden>
       <div class="slab">
         <header>
@@ -124,6 +124,29 @@
     <div id="zar" hidden></div>
     <div id="note" class="slab" hidden></div>
     <div id="toast" class="slab" hidden></div>
+    <div id="ayarlar" hidden>
+      <div class="slab" role="dialog" aria-label="Ayarlar">
+        <header>
+          <h2>Ayarlar</h2>
+          <button id="ayarK">Kapat</button>
+        </header>
+        <div class="ayar">
+          <b>Arayüz boyutu</b><small>Yazılar, düğmeler ve bütün pencereler birlikte büyür ya da küçülür.</small>
+          <div class="boy">
+            <button id="boyA" aria-label="Küçült">−</button><output id="boyN"></output
+            ><button id="boyC" aria-label="Büyüt">+</button><button id="boyO"></button>
+          </div>
+        </div>
+        <div class="ayar">
+          <b>Altın iz</b><small>Hedefe giden yolu yerde gösterir. Z ile kendiliğinden yürürsün.</small>
+          <button id="izB"></button>
+        </div>
+        <div class="ayar"><b>Görünüş</b><small>Dünyanın çizim tarzı. Tuşu L.</small><button id="tarz"></button></div>
+        <div class="ayar"><b>Kan</b><small>Yaralar ve parçalanma.</small><button id="kan"></button></div>
+        <div class="ayar"><b>Müzik</b><button id="muzik"></button></div>
+        <div class="ayar"><b>Ses</b><button id="ses"></button></div>
+      </div>
+    </div>
     <div id="tip" class="slab" hidden></div>
     <main id="menu"></main>
   </body>
