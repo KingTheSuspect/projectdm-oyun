@@ -11,8 +11,8 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@500;700;800&family=Grenze+Gotisch:wght@600;800&display=swap"
     />
-    <script type="module" crossorigin src="./assets/index-BZU0-gsc.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-rg87NQfu.css">
+    <script type="module" crossorigin src="./assets/index-CteNBQWK.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CVuTb17A.css">
   </head>
   <body data-rol="">
     <canvas id="oyun"></canvas>
@@ -44,7 +44,13 @@
           <span id="altin" data-tip="Altının"><b id="altinN">0</b></span>
         </div>
         <div id="can" class="cubuk"><i id="canLag"></i><i id="canQ"></i><i id="canS"></i><b id="canN"></b></div>
-        <div id="nefes" class="cubuk" data-tip="Nefesin: yuvarlanmak (Boşluk) çok, koşmak (Shift) az harcar. Bir an durunca dolar"><i></i></div>
+        <div
+          id="nefes"
+          class="cubuk"
+          data-tip="Nefesin: yuvarlanmak (Boşluk) çok, koşmak (Shift) az harcar. Bir an durunca dolar"
+        >
+          <i></i>
+        </div>
         <div id="sira">
           <div id="slots"></div>
           <div id="iksirler"></div>
@@ -80,10 +86,15 @@
     <div id="kose" class="yalniz-oyuncu">
       <button id="gorevB" title="Ne yapıyoruz: ana hedef ve yan işler (tuş: J)">Görevler</button>
       <button id="haritaB" title="Dünya haritası (tuş: M)">Harita</button>
-      <button id="zarAt" title="d20 at">d20</button>
-      <button id="ayarB" title="Arayüz boyutu, görünüş, ses, kan (tuş: O)">Ayarlar</button>
       <button id="tanriB" class="main" hidden data-tip="Tanrı görünümüne dön (T)">Tanrı (T)</button>
-      <button id="cik" title="Odadan çık">Çık</button>
+      <button id="digerB" aria-expanded="false" aria-label="Ayarlar, zar, çıkış" title="Ayarlar, zar, çıkış">
+        <svg viewBox="0 0 20 16" aria-hidden="true"><path d="M1 2H19M1 8H19M1 14H19" /></svg>
+      </button>
+      <div id="diger" hidden>
+        <button id="ayarB" title="Arayüz boyutu, görünüş, ses, kan (tuş: O)">Ayarlar</button>
+        <button id="zarAt" title="Kendi kendine bir d20 at">d20 at</button>
+        <button id="cik" title="Odadan çık">Çık</button>
+      </div>
     </div>
     <div id="hikaye" class="yalniz-oyuncu">
       <button id="simdi" hidden data-tip="Partinin şimdi yapacağı. Tıkla: yerdeki altın izi aç ya da kapat"></button>
@@ -102,6 +113,7 @@
     <div id="yasak" class="yalniz-oyuncu" hidden>Burada büyü yasak: muhafız görürse saldırır</div>
     <div id="baslik" hidden></div>
     <div id="hedefY" class="yalniz-oyuncu" role="status" hidden></div>
+    <div id="ogren" class="yalniz-oyuncu" role="status" hidden></div>
     <div id="harita" hidden>
       <canvas id="haritaZ"></canvas>
       <aside>
