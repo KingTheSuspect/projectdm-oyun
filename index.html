@@ -11,8 +11,8 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@500;700;800&family=Grenze+Gotisch:wght@600;800&display=swap"
     />
-    <script type="module" crossorigin src="./assets/index-CUQoWlcH.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BvpFZHfk.css">
+    <script type="module" crossorigin src="./assets/index-CkZ76JW5.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BXUXBK-8.css">
   </head>
   <body data-rol="">
     <canvas id="oyun"></canvas>
@@ -29,31 +29,23 @@
         </div>
         <div id="hint" role="status"></div>
         <div id="durum">
-          <button id="sayfaB" data-tip="Karakter sayfası (Tab)"><b id="sev">1</b></button>
+          <button id="sayfaB" data-tip="Kahramanın (Tab)"><b id="sev">1</b></button>
           <button
             id="sessizG"
             hidden
-            data-tip="Sessiz yürüyorsun, B kapatır. Arkadan sokul: seni fark etmemiş düşmana ilk vuruşun iki kat iner."
+            data-tip="Sessiz yürüyorsun (B kapatır). Seni görmeyen düşmana ilk vuruş iki kat."
           ></button>
           <div class="cubuk xp" data-tip="Partinin deneyimi"><i id="xpQ"></i></div>
           <button
             id="ilhamB"
             hidden
-            data-tip="İlhamın (X): dövüşte yakınca beklemelerin sıfırlanır, canın ve nefesin dolar, kısa süre öfkelenirsin. Bir zarı da ilhamla atabilirsin."
+            data-tip="İlham (X): dövüşte canını ve skillerini doldurur. Zarda iki zar atarsın."
           ></button>
-          <button
-            id="emirB"
-            hidden
-            data-tip="Yoldaşlarına emir ver (V). İmleç bir düşmanın üstündeyken V’ye basarsan ona saldırtabilirsin."
-          ></button>
+          <button id="emirB" hidden data-tip="Yoldaşlarına emir ver (V). İmleç düşmandaysa ona saldırırlar."></button>
           <span id="altin" data-tip="Altının"><b id="altinN">0</b></span>
         </div>
         <div id="can" class="cubuk"><i id="canLag"></i><i id="canQ"></i><i id="canS"></i><b id="canN"></b></div>
-        <div
-          id="nefes"
-          class="cubuk"
-          data-tip="Nefesin: yuvarlanmak (Boşluk) çok, koşmak (Shift) az harcar. Bir an durunca dolar"
-        >
+        <div id="nefes" class="cubuk" data-tip="Nefesin: koşunca ve yuvarlanınca azalır">
           <i></i>
         </div>
         <div id="sira">
@@ -85,24 +77,24 @@
 
     <div id="log" aria-live="polite"></div>
     <form id="soz" hidden>
-      <input id="sozM" maxlength="90" placeholder="Söyle, Enter ile gönder" autocomplete="off" />
-      <label class="slab yalniz-oyuncu"><input id="sozG" type="checkbox" />Yalnızca DM duysun</label>
+      <input id="sozM" maxlength="90" placeholder="Yaz, Enter ile söyle" autocomplete="off" />
+      <label class="slab yalniz-oyuncu"><input id="sozG" type="checkbox" />Sadece DM duysun</label>
     </form>
     <div id="kose" class="yalniz-oyuncu">
-      <button id="gorevB" title="Ne yapıyoruz: ana hedef ve yan işler (tuş: J)">Görevler</button>
-      <button id="haritaB" title="Dünya haritası (tuş: M)">Harita</button>
-      <button id="tanriB" class="main" hidden data-tip="Tanrı görünümüne dön (T)">Tanrı (T)</button>
+      <button id="gorevB" title="Tuş: J">Görevler</button>
+      <button id="haritaB" title="Tuş: M">Harita</button>
+      <button id="tanriB" class="main" hidden data-tip="DM ekranına dön (T)">Tanrı (T)</button>
       <button id="digerB" aria-expanded="false" aria-label="Ayarlar, zar, çıkış" title="Ayarlar, zar, çıkış">
         <svg viewBox="0 0 20 16" aria-hidden="true"><path d="M1 2H19M1 8H19M1 14H19" /></svg>
       </button>
       <div id="diger" hidden>
-        <button id="ayarB" title="Arayüz boyutu, görünüş, ses, kan (tuş: O)">Ayarlar</button>
-        <button id="zarAt" title="Kendi kendine bir d20 at">d20 at</button>
+        <button id="ayarB" title="Tuş: O">Ayarlar</button>
+        <button id="zarAt" title="Bir d20 at">d20 at</button>
         <button id="cik" title="Odadan çık">Çık</button>
       </div>
     </div>
     <div id="hikaye" class="yalniz-oyuncu">
-      <button id="simdi" hidden data-tip="Partinin şimdi yapacağı. Tıkla: yerdeki altın izi aç ya da kapat"></button>
+      <button id="simdi" hidden data-tip="Tıkla: altın izi aç ya da kapat"></button>
       <div id="gorevler"></div>
     </div>
     <div id="perde" hidden>
@@ -115,7 +107,13 @@
       <button>Geç (Boşluk)</button>
     </div>
     <div id="kavga" class="yalniz-oyuncu" role="status" hidden></div>
-    <div id="yasak" class="yalniz-oyuncu" hidden>Burada büyü yasak: muhafız görürse saldırır</div>
+    <div id="yasak" class="yalniz-oyuncu" data-tip="Büyü yaparsan muhafız saldırır" hidden>
+      <svg viewBox="0 0 22 24" aria-hidden="true">
+        <path d="M11 2C13 7 18 9 18 15A7 7 0 0 1 4 15C4 11 7 10 8 6C10 8 10 9 10 11C12 9 12 5 11 2Z" fill="#ffb06a" />
+        <path d="M2 3L20 22" stroke="#ff5a44" stroke-width="3.4" stroke-linecap="round" />
+      </svg>
+      <b>Büyü yasak</b>
+    </div>
     <div id="baslik" hidden></div>
     <div id="hedefY" class="yalniz-oyuncu" role="status" hidden></div>
     <div id="ogren" class="yalniz-oyuncu" role="status" hidden></div>
@@ -163,18 +161,18 @@
           <button id="ayarK">Kapat</button>
         </header>
         <div class="ayar">
-          <b>Arayüz boyutu</b><small>Yazılar, düğmeler ve bütün pencereler birlikte büyür ya da küçülür.</small>
+          <b>Arayüz boyutu</b>
           <div class="boy">
             <button id="boyA" aria-label="Küçült">−</button><output id="boyN"></output
             ><button id="boyC" aria-label="Büyüt">+</button><button id="boyO"></button>
           </div>
         </div>
         <div class="ayar">
-          <b>Altın iz</b><small>Hedefe giden yolu yerde gösterir. Z ile kendiliğinden yürürsün.</small>
+          <b>Altın iz</b><small>Hedefin yolunu gösterir. Z: kendi yürürsün.</small>
           <button id="izB"></button>
         </div>
-        <div class="ayar"><b>Görünüş</b><small>Dünyanın çizim tarzı. Tuşu L.</small><button id="tarz"></button></div>
-        <div class="ayar"><b>Kan</b><small>Yaralar ve parçalanma.</small><button id="kan"></button></div>
+        <div class="ayar"><b>Görünüş</b><small>Tuş: L</small><button id="tarz"></button></div>
+        <div class="ayar"><b>Kan</b><button id="kan"></button></div>
         <div class="ayar"><b>Müzik</b><button id="muzik"></button></div>
         <div class="ayar"><b>Ses</b><button id="ses"></button></div>
         <div class="surumyer"></div>
